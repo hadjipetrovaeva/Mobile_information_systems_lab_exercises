@@ -1,17 +1,40 @@
-# exam_schedule
+# Lab 1 - Exam Schedule
 
-Exam schedule application
+Mobile Information Systems - FINKI
 
-## Getting Started
+**Student index:** 233157
 
-This project is a starting point for a Flutter application.
+## About the application
 
-A few resources to get you started if this is your first Flutter project:
+A mobile application developed using Flutter and Dart for displaying and managing an exam schedule.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- List of 10 exams sorted chronologically
+- Subject name, exam date, time and classrooms
+- Different colors for past and upcoming exams
+- Total number of exams
+- Detailed exam view
+- Remaining time until the exam in days and hours
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/examList.png" width="250" />
+  <img src="screenshots/upcomingExam.png" width="250" />
+  <img src="screenshots/pastExam.png" width="250" />
+</p>
+
+## Technologies
+
+- Flutter
+- Dart
+- Android Studio
+
+## Running the application
+
+```bash
+flutter pub get
+flutter run
+```
+

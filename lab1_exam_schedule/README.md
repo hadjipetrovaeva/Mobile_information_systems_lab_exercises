@@ -31,10 +31,5 @@ A mobile application developed using Flutter and Dart for displaying and managin
 - Dart
 - Android Studio
 
-## Running the application
 
-```bash
-flutter pub get
-flutter run
-```
 
